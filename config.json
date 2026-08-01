@@ -1,0 +1,17 @@
+{
+  "target": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1234567890",
+    "usernames": ["johndoe", "doejohn123"]
+  },
+  "api_keys": {
+    "haveibeenpwned": "VOTRE_CLE_API_HIBP",
+    "fullcontact": "VOTRE_CLE_API_FULLCONTACT",
+    "spokeo": "VOTRE_CLE_API_SPOKEO",
+    "twitter": "VOTRE_CLE_API_TWITTER"
+  },
+  "output_dir": "./doxing_report",
+  "max_threads": 8,
+  "proxies": ["http://proxy1:port", "http://proxy2:port"]
+}
